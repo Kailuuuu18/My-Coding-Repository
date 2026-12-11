@@ -1,0 +1,8 @@
+Start the program.
+Import the required Python socket module.
+Get the target IP address from the user.
+Define a list of commonly used ports.
+Scan each port using a socket connection.
+Identify whether the port is open or closed.
+Display the scanning results.
+Stop the program.

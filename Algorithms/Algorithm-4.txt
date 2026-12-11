@@ -1,0 +1,7 @@
+1. Start the program.
+2. Display a sample message to the user.
+3. Ask the user to identify whether the message is genuine or suspicious.
+4. Check the user&#39;s answer.
+5. Display whether the answer is correct or incorrect.
+6. Provide a safety awareness message.
+7. Stop the program.
