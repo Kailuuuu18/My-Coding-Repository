@@ -1,0 +1,17 @@
+Commands: 
+1.)Vi <file_name>.sh – used to create executable script file
+ 2.)Chmod +x <file_name>.sh – to add executable property 
+ 3.) ./<file_name> – to run a executable file 
+
+Script: 
+#!/bin/bash 
+echo "Network Reconnaissance" 
+echo "Hostname:" 
+hostname 
+echo "IP Address:" 
+hostname -I 
+echo "Network Details:" 
+ip addr 
+echo "Routing Details:" 
+ip route 
+ping -c 4 127.0.0.1 – In this line use your machine ip address echo "Reconnaissance Completed" 

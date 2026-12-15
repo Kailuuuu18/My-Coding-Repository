@@ -1,0 +1,8 @@
+HTTP Directory Enumeration Using Metasploit
+Algorthim:
+Open the Kali Linux terminal.
+Start the Metasploit Framework.
+Search for the HTTP directory scanner module.
+Select the directory enumeration module.
+Set the target IP address and HTTP port.
+Execute the module and observe the results.

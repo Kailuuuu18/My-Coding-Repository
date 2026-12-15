@@ -1,5 +1,4 @@
 print("SOCIAL ENGINEERING SIMULATION")
-
 message = "Your bank account will be blocked. Verify your details immediately!"
 print("\nSample Message:")
 print(message)
